@@ -9,6 +9,11 @@ una vez iniciada la sesion la pagina nos muestra una introduccion acerca de como
 
 ![App Screenshot](https://res.cloudinary.com/dcq6pmwq3/image/upload/c_scale,w_614/v1678833646/WhatsApp_Image_2023-03-14_at_17.40.17_ra6x0d.jpg)
 
+al dar click sobre el boton de agregar se nos despliega una nueva ventana donde ingresamos los datos respectivos,tal copmo muestra la imagen
+![App Screenshot](https://res.cloudinary.com/dcq6pmwq3/image/upload/c_scale,w_614/v1678834014/WhatsApp_Image_2023-03-14_at_17.46.40_oat5rt.jpg)
+
+
+
 
 en la seccion de busqueda y filtros,podras encontrar tambien informacion acerca de como se realiza el filtrado,segun el tipo de vivienda y la ubicacion
 
