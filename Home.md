@@ -5,6 +5,10 @@ Para poder interactuar en el aplicativo es necesario iniciar sesion o registrars
 
 ![App Screenshot](https://res.cloudinary.com/duvxdk55r/image/upload/c_limit,w_275/v1678833151/WhatsApp_Image_2023-03-14_at_5.31.25_PM_ref9xc.jpg)
 
+una vez iniciada la sesion la pagina nos muestra una introduccion acerca de como agregar una nueva vivienda en renta
+
+![App Screenshot](https://res.cloudinary.com/dcq6pmwq3/image/upload/c_scale,w_614/v1678833646/WhatsApp_Image_2023-03-14_at_17.40.17_ra6x0d.jpg)
+
 
 # CARACTERISTICAS
 puedes encontrar el uso de geolocacion ,puedes navegar en el mapa de google y buscar la propiedad de tu interes,puedes publicar nuevos inmuebles y seras redirigido a un chat directo con el propietario del inmueble.
