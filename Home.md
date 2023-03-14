@@ -25,3 +25,28 @@ puedes encontrar el uso de geolocacion ,puedes navegar en el mapa de google y bu
 
 # LO QUE NO FUNCIONA
 en el momento de realizar el despliegue global no es posible cargar el mapa,debido a que para esto se requiere el acceso de los servidores de google-maps
+
+
+## Historia de usuario detallada
+
+| Identificador           | HU<< AAA >>                    | 
+|-------------------------|--------------------------------| 
+| Nombre                  | << Nombre >>                   | 
+| Descripción             | << Descripción >>              | 
+| Criterios de aceptación | << Criterios de aceptación >>  | 
+| Mockups                 | << Mockups >>                  | 
+| Autor                   | @usuario                       | 
+
+
+
+
+### Revisión
+| Criterio      | Comentario       | Realizado por |
+|---------------|------------------|---------------|
+| Completo      | << Comentario >> | @usuario      |
+| Consistente   | << Comentario >> | @usuario      |
+| Negociable    | << Comentario >> | @usuario      |
+| Valiosa       | << Comentario >> | @usuario      |
+| Estimable     | << Comentario >> | @usuario      |
+| Pequeña       | << Comentario >> | @usuario      |
+| Comprobable   | << Comentario >> | @usuario      |
