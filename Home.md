@@ -2,6 +2,7 @@ Welcome to the app-rentas wiki!
 
 # MODO DE USO
 Para poder interactuar en el aplicativo es necesario iniciar sesion o registrarse ;ya que sin hacer esto la primera vez no podras interactuar
+
 ![App Screenshot](https://res.cloudinary.com/duvxdk55r/image/upload/c_limit,w_275/v1678833151/WhatsApp_Image_2023-03-14_at_5.31.25_PM_ref9xc.jpg)
 
 
