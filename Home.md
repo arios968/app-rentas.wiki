@@ -31,9 +31,14 @@ en el momento de realizar el despliegue global no es posible cargar el mapa,debi
 
 | Identificador           | HU<< AAA >>                    | 
 |-------------------------|--------------------------------| 
-| Nombre                  | << Nombre >>                   | 
-| Descripción             | << Descripción >>              | 
-| Criterios de aceptación | << Criterios de aceptación >>  | 
+| Nombre                  | << Publicar un Inmueble en alquiler >>                   | 
+| Descripción             | << Como arrendador quiero publicar un inmueble  >>              | 
+| Criterios de aceptación | << al dar click en el boton publicar   >>  | 
+|                         | <<al dar click en el boton publicar >>  | 
+|                         | <<al dar click en el boton publicar >>  | 
+|                         | <<al dar click en el boton publicar >>  | 
+|                         | <<al dar click en el boton publicar >>  | 
+
 | Mockups                 | << Mockups >>                  | 
 | Autor                   | @usuario                       | 
 
